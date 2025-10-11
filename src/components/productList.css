@@ -1,0 +1,74 @@
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center; /* center all cards */
+  padding: 20px;
+  background-color: rgb(239, 229, 229);
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;     /* stack image, title, price, button */
+  justify-content: space-between;
+  align-items: center;
+  width: 220px;               /* fixed width for all cards */
+  height: 420px;              /* fixed height so cards align */
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+  width: 200px;
+  height: 300px;
+ object-fit: contain;         /* keeps full image visible */
+  background-color: #f9f9f9;  /* fills empty space if aspect ratio differs */
+  border-radius: 8px;
+}
+
+.product-card h2 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 10px 0 6px;
+  height: 40px;               /* fixes uneven title wrapping */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;      /* show max 2 lines */
+  -webkit-box-orient: vertical;
+}
+
+.product-card p {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.product-card .btn {
+  margin-top: auto;           /* pushes button to bottom */
+  margin-bottom: 10px;        /* equal spacing from bottom */
+  padding: 10px 16px;
+  width: 100%;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.product-card .btn:hover {
+  background-color: #0056b3;
+}

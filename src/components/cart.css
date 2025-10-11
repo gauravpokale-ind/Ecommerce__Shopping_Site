@@ -1,0 +1,180 @@
+/* .wrapper{
+     display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+}
+.cart-page-container{
+    width: 500px;
+    margin: auto;
+    border: 2px solid black;
+    border-radius: 5px;
+    margin: 20px;
+    padding: 20px;
+    background-color: rgb(241, 120, 76);
+}
+.cart-container h2{
+    color: white;
+}  */
+
+/* Wrapper - centers the cart page */
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+/* Cart page main container */
+.cart-page-container {
+  width: 100%;
+  max-width: 800px;
+}
+
+/* Inner cart box */
+.cart-container {
+  background-color: #ec9a8f;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cart-container h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333;
+}
+
+/* Each cart item row */
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid #ddd;
+  padding: 16px 0;
+}
+
+.cart-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+/* Item details section */
+.cart-item-detais {
+  flex: 1;
+}
+
+.cart-item-detais h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  color: #222;
+}
+
+.cart-item-detais p {
+  margin: 0 0 12px;
+  font-size: 16px;
+  color: #555;
+}
+
+/* Input + buttons container */
+.input-text {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.input-text input {
+  width: 60px;
+  padding: 6px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.input-text button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.input-text button:first-of-type {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.input-text button:first-of-type:hover {
+  background-color: #0056b3;
+}
+
+.input-text button:last-of-type {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.input-text button:last-of-type:hover {
+  background-color: #a71d2a;
+}
+
+/* Total section */
+.cart-total {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: right;
+  color: #333;
+}
+
+/* Back button */
+.back-button {
+  margin-top: 20px;
+  display: inline-block;
+  padding: 10px 16px;
+  background-color: #6c757d;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.back-button a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+}
+
+.back-button:hover {
+  background-color: #5a6268;
+}
+
+.emptyCard {
+  text-align: center;
+  background-color: #ec9a8f;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.emptyCard button {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  padding: 15px;
+  border-radius: 15px;
+  border: none;
+}
+
+.emptyCard button a {
+  text-decoration: none;
+  /* remove underline */
+  color: #181717;
+  /* white text */
+  font-weight: 500;
+  display: inline-block;
+  /* ensures clickable area fits well */
+  /* border-radius: 15px; */
+}

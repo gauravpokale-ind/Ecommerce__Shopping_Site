@@ -1,0 +1,29 @@
+.shoppingCart {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ec9a8f;
+}
+
+.shoppingCart h1 {
+    color: white;
+    margin-left: 10px;
+}
+
+.shopping-item a {
+    margin-right: 10px;
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+.headLine {
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+}
+
+.headLine a {
+  color: inherit;       /* inherit the color from parent (h1) */
+  text-decoration: none; /* remove underline */
+}
