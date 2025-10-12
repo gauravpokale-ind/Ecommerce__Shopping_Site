@@ -1,7 +1,7 @@
 import React from 'react'
 
 function Help() {
-  console.log("This is first changes in main");
+  console.log("This is third changes in main");
   
   return (
     <div>
