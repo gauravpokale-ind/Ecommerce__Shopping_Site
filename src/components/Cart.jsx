@@ -24,7 +24,7 @@ function Cart() {
         {cartItems.length === 0 ? (
           <div className="emptyCard">
             <h3>Your cart is Empty</h3>
-            <button><Link to="/">Back to Shopping</Link></button>
+            <button><Link to="/ProductList">Back to Shopping</Link></button>
           </div>
         ) : (
           <div className="cart-container">
@@ -50,7 +50,7 @@ function Cart() {
             <div className="cart-total">
               <p>Total Price: ₹ {totalPrice.toFixed(1)}</p>
             </div>
-            <button className="back-button"><Link to="/">Back to Shopping</Link></button>
+            <button className="back-button"><Link to="/ProductList">Back to Shopping</Link></button>
           </div>
         )}
       </div>
